@@ -2,19 +2,23 @@
 /**
  * Validates every theme against schema/theme.schema.json and generates:
  *   themes/<id>/README.md   page of the theme, with its preview
+ *   themes/<id>/thumb.webp  small copy of preview.png for the gallery cards (Antares and the README table)
  *   index.json              list of the themes, read by Antares
  *   the theme table in README.md (between the THEMES markers)
  *
  *   node scripts/build.js           validate and write
  *   node scripts/build.js --check   validate and fail if a generated file is out of date (CI)
  */
+const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
 const Ajv = require('ajv');
+const sharp = require('sharp');
 
 const root = path.resolve(__dirname, '..');
 const check = process.argv.includes('--check');
 const RAW = 'https://raw.githubusercontent.com/antares-sql/themes/main';
+const THUMB_WIDTH = 512; // cards are ~250px wide: sharp on 2x screens
 
 const schema = JSON.parse(fs.readFileSync(path.join(root, 'schema/theme.schema.json'), 'utf8'));
 const validate = new Ajv({ allErrors: true, strict: false }).compile(schema);
@@ -62,7 +66,26 @@ if (problems.length) {
    process.exit(1);
 }
 
-const appearanceLabel = theme => theme.appearance === 'dark' ? '🌙 Dark' : '☀️ Light';
+(async () => {
+// Thumbnails: index.json records the hash of the preview each one was made from (?v=, also a cache buster),
+// so the check doesn't depend on the encoder producing identical bytes on every platform
+const indexPath = path.join(root, 'index.json');
+const previousIndex = fs.existsSync(indexPath) ? JSON.parse(fs.readFileSync(indexPath, 'utf8')) : { themes: [] };
+const versionOf = url => /[?&]v=([^&]+)/.exec(url ?? '')?.[1];
+const versions = {};
+
+for (const theme of themes) {
+   const dir = path.join(themesDir, theme.id);
+   const version = crypto.createHash('sha256').update(fs.readFileSync(path.join(dir, 'preview.png'))).digest('hex').slice(0, 12);
+   versions[theme.id] = version;
+   const thumb = path.join(dir, 'thumb.webp');
+   const previous = previousIndex.themes?.find(entry => entry.id === theme.id);
+   if (fs.existsSync(thumb) && versionOf(previous?.thumbnail) === version) continue;
+   if (check) outdated.push(path.relative(root, thumb));
+   else await sharp(path.join(dir, 'preview.png')).resize(THUMB_WIDTH).webp({ quality: 80 }).toFile(thumb);
+}
+
+const appearanceLabel =theme => theme.appearance === 'dark' ? '🌙 Dark' : '☀️ Light';
 
 for (const theme of themes) {
    const readme = [
@@ -101,14 +124,15 @@ const index = {
       tags: theme.tags ?? [],
       // relative to index.json, so a fork or a local copy works too
       theme: `themes/${theme.id}/theme.json`,
-      preview: `themes/${theme.id}/preview.png`
+      preview: `themes/${theme.id}/preview.png?v=${versions[theme.id]}`,
+      thumbnail: `themes/${theme.id}/thumb.webp?v=${versions[theme.id]}`
    }))
 };
-write(path.join(root, 'index.json'), JSON.stringify(index, null, 2) + '\n');
+write(indexPath, JSON.stringify(index, null, 2) + '\n');
 
 const readmePath = path.join(root, 'README.md');
 const readme = fs.readFileSync(readmePath, 'utf8');
-const rows = themes.map(theme => `| [${theme.name}](themes/${theme.id}) | ${appearanceLabel(theme)} | <img src="themes/${theme.id}/preview.png" width="240"> |`);
+const rows = themes.map(theme => `| [${theme.name}](themes/${theme.id}) | ${appearanceLabel(theme)} | <img src="themes/${theme.id}/thumb.webp" width="240"> |`);
 const table = ['<!-- THEMES:START -->', '| Theme | Appearance | Preview |', '|---|---|---|', ...rows, '<!-- THEMES:END -->'].join('\n');
 write(readmePath, readme.replace(/<!-- THEMES:START -->[\s\S]*<!-- THEMES:END -->/, table));
 
@@ -117,3 +141,7 @@ if (outdated.length) {
    process.exit(1);
 }
 console.log(`✔ ${themes.length} themes`);
+})().catch(err => {
+   console.error(err);
+   process.exit(1);
+});
