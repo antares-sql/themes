@@ -1,0 +1,202 @@
+{
+  "$schema": "https://raw.githubusercontent.com/antares-sql/themes/main/schema/theme.schema.json",
+  "schemaVersion": 1,
+  "id": "github-dark",
+  "name": "GitHub Dark",
+  "appearance": "dark",
+  "author": "raffy",
+  "description": "GitHub Dark for Antares: the Primer palette applied to the interface and to the SQL editor.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "tags": [
+    "github",
+    "dark",
+    "primer"
+  ],
+  "colors": {
+    "bg-app": "#0d1117",
+    "bg-panel": "#161b22",
+    "bg-panel-hover": "#21262d",
+    "bg-surface": "#0d1117",
+    "bg-raised": "#161b22",
+    "bg-titlebar": "#010409",
+    "bg-settingbar": "#010409",
+    "settingbar-text": "#f0f6fc",
+    "bg-tabbar": "#010409",
+    "bg-card": "#161b22",
+    "bg-hover": "rgb(177 186 196 / 12%)",
+    "bg-hover-strong": "rgb(177 186 196 / 24%)",
+    "bg-overlay": "rgb(1 4 9 / 70%)",
+    "text": "#e6edf3",
+    "text-muted": "#8b949e",
+    "text-placeholder": "#6e7681",
+    "success": "#3fb950",
+    "warning": "#d29922",
+    "error": "#f85149",
+    "border": "#30363d",
+    "border-subtle": "#21262d",
+    "separator": "#21262d",
+    "divider": "#21262d",
+    "shadow-color": "#010409",
+    "input-bg": "#0d1117",
+    "input-bg-readonly": "#161b22",
+    "input-bg-disabled": "#161b22",
+    "menu-hover-bg": "#21262d",
+    "menu-hover-text": "#e6edf3",
+    "modal-header-bg": "#161b22",
+    "modal-header-text": "#e6edf3",
+    "context-bg": "#161b22",
+    "context-text": "#e6edf3",
+    "context-hover": "#21262d",
+    "context-border": "#30363d",
+    "tooltip-bg": "#30363d",
+    "tooltip-text": "#f0f6fc",
+    "btn-dark-bg": "#21262d",
+    "btn-dark-bg-hover": "#30363d",
+    "btn-gray-bg": "#30363d",
+    "btn-gray-bg-hover": "#3d444d",
+    "btn-text": "#ffffff",
+    "code-bg": "rgb(110 118 129 / 20%)",
+    "code-border": "#30363d",
+    "code-text": "#e6edf3",
+    "scrollbar-track": "#0d1117",
+    "scrollbar-thumb": "rgb(110 118 129 / 60%)",
+    "scrollbar-thumb-hover": "rgb(139 148 158 / 80%)",
+    "grid-header-bg": "#161b22",
+    "grid-header-border": "#21262d",
+    "grid-row-bg": "#0d1117",
+    "grid-border": "#21262d",
+    "grid-cell-focus": "#2f81f7",
+    "grid-cell-focus-bg": "rgb(47 129 247 / 15%)",
+    "table-border": "#21262d",
+    "table-row-alt": "#11161d",
+    "table-row-hover": "#161b22",
+    "table-row-active": "#1c2128",
+    "table-row-selected": "rgb(47 129 247 / 20%)",
+    "diagram-dot": "rgb(240 246 252 / 8%)",
+    "diagram-table-bg": "#161b22",
+    "diagram-table-border": "#30363d",
+    "diagram-header-bg": "#1c2128",
+    "diagram-row-linked": "rgb(47 129 247 / 6%)",
+    "diagram-row-hover": "rgb(240 246 252 / 6%)",
+    "diagram-relation": "#6e7681",
+    "type-string": "#7ee787",
+    "type-number": "#79c0ff",
+    "type-date": "#d2a8ff",
+    "type-bit": "#56d4dd",
+    "type-blob": "#ffa657",
+    "type-array": "#ff9bce",
+    "type-enum": "#e3b341",
+    "type-unknown": "#8b949e",
+    "size-chart-fill": "#2f81f7",
+    "size-chart-track": "#21262d"
+  },
+  "shape": {
+    "radius": "0.3rem",
+    "radius-lg": "0.6rem",
+    "border-width": "0.05rem",
+    "border-width-lg": "0.1rem",
+    "grid-border-width": "0.05rem",
+    "focus-ring-width": "0.1rem",
+    "scrollbar-size": "10px",
+    "focus-ring-color": "#2f81f7"
+  },
+  "editor": {
+    "colors": {
+      "background": "#0d1117",
+      "foreground": "#e6edf3",
+      "cursor": "#e6edf3",
+      "selection": "rgb(47 129 247 / 25%)",
+      "gutterBackground": "#0d1117",
+      "gutterForeground": "#6e7681",
+      "gutterActiveLine": "#161b22",
+      "activeLine": "#161b22",
+      "matchingBracket": "rgb(63 185 80 / 25%)",
+      "selectionMatch": "rgb(47 129 247 / 15%)",
+      "invisible": "#484f58"
+    },
+    "syntax": {
+      "keyword": {
+        "color": "#ff7b72"
+      },
+      "operator": {
+        "color": "#ff7b72"
+      },
+      "type": {
+        "color": "#ffa657"
+      },
+      "builtin": {
+        "color": "#d2a8ff"
+      },
+      "number": {
+        "color": "#79c0ff"
+      },
+      "atom": {
+        "color": "#79c0ff"
+      },
+      "string": {
+        "color": "#a5d6ff"
+      },
+      "regexp": {
+        "color": "#a5d6ff"
+      },
+      "comment": {
+        "color": "#8b949e",
+        "fontStyle": "italic"
+      },
+      "variable": {
+        "color": "#ffa657"
+      },
+      "property": {
+        "color": "#79c0ff"
+      },
+      "punctuation": {
+        "color": "#e6edf3"
+      },
+      "tag": {
+        "color": "#7ee787"
+      },
+      "attribute": {
+        "color": "#79c0ff"
+      },
+      "attributeValue": {
+        "color": "#a5d6ff"
+      },
+      "tagPunctuation": {
+        "color": "#e6edf3"
+      },
+      "heading": {
+        "color": "#79c0ff",
+        "fontWeight": "bold"
+      },
+      "emphasis": {
+        "color": "#e6edf3",
+        "fontStyle": "italic"
+      },
+      "strong": {
+        "color": "#e6edf3",
+        "fontWeight": "bold"
+      },
+      "link": {
+        "color": "#79c0ff",
+        "textDecoration": "underline"
+      },
+      "list": {
+        "color": "#ffa657"
+      },
+      "quote": {
+        "color": "#7ee787"
+      },
+      "monospace": {
+        "color": "#ffa657"
+      },
+      "meta": {
+        "color": "#8b949e"
+      },
+      "invalid": {
+        "color": "#ffa198",
+        "backgroundColor": "#490202"
+      }
+    }
+  }
+}

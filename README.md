@@ -63,6 +63,8 @@ The themes tagged `ace` are the code editor themes Antares inherited from the Ac
 | [Dreamweaver](themes/dreamweaver) | ☀️ Light | <img src="themes/dreamweaver/thumb.webp" width="240"> |
 | [Eclipse](themes/eclipse) | ☀️ Light | <img src="themes/eclipse/thumb.webp" width="240"> |
 | [GitHub](themes/github) | ☀️ Light | <img src="themes/github/thumb.webp" width="240"> |
+| [GitHub Dark](themes/github-dark) | 🌙 Dark | <img src="themes/github-dark/thumb.webp" width="240"> |
+| [GitHub Light](themes/github-light) | ☀️ Light | <img src="themes/github-light/thumb.webp" width="240"> |
 | [Green on Black](themes/gob) | 🌙 Dark | <img src="themes/gob/thumb.webp" width="240"> |
 | [Gruvbox](themes/gruvbox) | 🌙 Dark | <img src="themes/gruvbox/thumb.webp" width="240"> |
 | [High Contrast Dark](themes/high-contrast-dark) | 🌙 Dark | <img src="themes/high-contrast-dark/thumb.webp" width="240"> |

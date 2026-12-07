@@ -172,6 +172,36 @@
       "thumbnail": "themes/github/thumb.webp?v=78c075e62427"
     },
     {
+      "id": "github-dark",
+      "name": "GitHub Dark",
+      "appearance": "dark",
+      "author": "raffy",
+      "description": "GitHub Dark for Antares: the Primer palette applied to the interface and to the SQL editor.",
+      "tags": [
+        "github",
+        "dark",
+        "primer"
+      ],
+      "theme": "themes/github-dark/theme.json",
+      "preview": "themes/github-dark/preview.png?v=3cb7f99f4d77",
+      "thumbnail": "themes/github-dark/thumb.webp?v=3cb7f99f4d77"
+    },
+    {
+      "id": "github-light",
+      "name": "GitHub Light",
+      "appearance": "light",
+      "author": "raffy",
+      "description": "GitHub Light for Antares: the Primer palette applied to the interface and to the SQL editor.",
+      "tags": [
+        "github",
+        "light",
+        "primer"
+      ],
+      "theme": "themes/github-light/theme.json",
+      "preview": "themes/github-light/preview.png?v=cd922171b9ad",
+      "thumbnail": "themes/github-light/thumb.webp?v=cd922171b9ad"
+    },
+    {
       "id": "gob",
       "name": "Green on Black",
       "appearance": "dark",
