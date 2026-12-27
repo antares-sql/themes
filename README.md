@@ -91,6 +91,7 @@ The themes tagged `ace` are the code editor themes Antares inherited from the Ac
 | [Tomorrow Night Bright](themes/tomorrow-night-bright) | 🌙 Dark | <img src="themes/tomorrow-night-bright/thumb.webp" width="240"> |
 | [Tomorrow Night 80s](themes/tomorrow-night-eighties) | 🌙 Dark | <img src="themes/tomorrow-night-eighties/thumb.webp" width="240"> |
 | [Twilight](themes/twilight) | 🌙 Dark | <img src="themes/twilight/thumb.webp" width="240"> |
+| [Undergrowth](themes/undergrowth) | 🌙 Dark | <img src="themes/undergrowth/thumb.webp" width="240"> |
 | [Vibrant Ink](themes/vibrant-ink) | 🌙 Dark | <img src="themes/vibrant-ink/thumb.webp" width="240"> |
 | [Xcode](themes/xcode) | ☀️ Light | <img src="themes/xcode/thumb.webp" width="240"> |
 <!-- THEMES:END -->

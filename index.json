@@ -543,6 +543,21 @@
       "thumbnail": "themes/twilight/thumb.webp?v=00c2ae3bfda0"
     },
     {
+      "id": "undergrowth",
+      "name": "Undergrowth",
+      "appearance": "dark",
+      "author": "Fabio Di Stasio",
+      "description": "A walk in the woods at dusk: moss and fern greens over dark soil, with amber resin, terracotta, heather and lake blue.",
+      "tags": [
+        "nature",
+        "forest",
+        "green"
+      ],
+      "theme": "themes/undergrowth/theme.json",
+      "preview": "themes/undergrowth/preview.png?v=e2a5c482a12c",
+      "thumbnail": "themes/undergrowth/thumb.webp?v=e2a5c482a12c"
+    },
+    {
       "id": "vibrant-ink",
       "name": "Vibrant Ink",
       "appearance": "dark",
