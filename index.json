@@ -30,6 +30,34 @@
       "thumbnail": "themes/aquascape/thumb.webp?v=090c26c784e6"
     },
     {
+      "id": "catppuccin-latte",
+      "name": "Catppuccin Latte",
+      "appearance": "light",
+      "author": "Catppuccin, ported by Fabio Di Stasio",
+      "description": "The light flavor of Catppuccin, the soothing pastel theme, for Antares. Palette and style guide: catppuccin.com, Copyright (c) 2021 Catppuccin.",
+      "tags": [
+        "catppuccin",
+        "pastel"
+      ],
+      "theme": "themes/catppuccin-latte/theme.json",
+      "preview": "themes/catppuccin-latte/preview.png?v=7fe967f154ec",
+      "thumbnail": "themes/catppuccin-latte/thumb.webp?v=7fe967f154ec"
+    },
+    {
+      "id": "catppuccin-mocha",
+      "name": "Catppuccin Mocha",
+      "appearance": "dark",
+      "author": "Catppuccin, ported by Fabio Di Stasio",
+      "description": "The darkest flavor of Catppuccin, the soothing pastel theme, for Antares. Palette and style guide: catppuccin.com, Copyright (c) 2021 Catppuccin.",
+      "tags": [
+        "catppuccin",
+        "pastel"
+      ],
+      "theme": "themes/catppuccin-mocha/theme.json",
+      "preview": "themes/catppuccin-mocha/preview.png?v=ac3c3b2e05fd",
+      "thumbnail": "themes/catppuccin-mocha/thumb.webp?v=ac3c3b2e05fd"
+    },
+    {
       "id": "chaos",
       "name": "Chaos",
       "appearance": "dark",
