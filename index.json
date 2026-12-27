@@ -11,8 +11,8 @@
         "ace"
       ],
       "theme": "themes/ambiance/theme.json",
-      "preview": "themes/ambiance/preview.png?v=ced28da54aa0",
-      "thumbnail": "themes/ambiance/thumb.webp?v=ced28da54aa0"
+      "preview": "themes/ambiance/preview.png?v=e9f2c7abf161",
+      "thumbnail": "themes/ambiance/thumb.webp?v=e9f2c7abf161"
     },
     {
       "id": "aquascape",
@@ -26,8 +26,8 @@
         "teal"
       ],
       "theme": "themes/aquascape/theme.json",
-      "preview": "themes/aquascape/preview.png?v=090c26c784e6",
-      "thumbnail": "themes/aquascape/thumb.webp?v=090c26c784e6"
+      "preview": "themes/aquascape/preview.png?v=985079b4a42c",
+      "thumbnail": "themes/aquascape/thumb.webp?v=985079b4a42c"
     },
     {
       "id": "catppuccin-latte",
@@ -40,8 +40,8 @@
         "pastel"
       ],
       "theme": "themes/catppuccin-latte/theme.json",
-      "preview": "themes/catppuccin-latte/preview.png?v=7fe967f154ec",
-      "thumbnail": "themes/catppuccin-latte/thumb.webp?v=7fe967f154ec"
+      "preview": "themes/catppuccin-latte/preview.png?v=d03353dad4db",
+      "thumbnail": "themes/catppuccin-latte/thumb.webp?v=d03353dad4db"
     },
     {
       "id": "catppuccin-mocha",
@@ -54,8 +54,8 @@
         "pastel"
       ],
       "theme": "themes/catppuccin-mocha/theme.json",
-      "preview": "themes/catppuccin-mocha/preview.png?v=ac3c3b2e05fd",
-      "thumbnail": "themes/catppuccin-mocha/thumb.webp?v=ac3c3b2e05fd"
+      "preview": "themes/catppuccin-mocha/preview.png?v=ad4851f86131",
+      "thumbnail": "themes/catppuccin-mocha/thumb.webp?v=ad4851f86131"
     },
     {
       "id": "chaos",
@@ -67,8 +67,8 @@
         "ace"
       ],
       "theme": "themes/chaos/theme.json",
-      "preview": "themes/chaos/preview.png?v=2699fb9f121b",
-      "thumbnail": "themes/chaos/thumb.webp?v=2699fb9f121b"
+      "preview": "themes/chaos/preview.png?v=24c7d7416e76",
+      "thumbnail": "themes/chaos/thumb.webp?v=24c7d7416e76"
     },
     {
       "id": "chrome",
@@ -80,8 +80,8 @@
         "ace"
       ],
       "theme": "themes/chrome/theme.json",
-      "preview": "themes/chrome/preview.png?v=fce3576d00af",
-      "thumbnail": "themes/chrome/thumb.webp?v=fce3576d00af"
+      "preview": "themes/chrome/preview.png?v=9e660faf9db1",
+      "thumbnail": "themes/chrome/thumb.webp?v=9e660faf9db1"
     },
     {
       "id": "clouds",
@@ -93,8 +93,8 @@
         "ace"
       ],
       "theme": "themes/clouds/theme.json",
-      "preview": "themes/clouds/preview.png?v=1612be24fa44",
-      "thumbnail": "themes/clouds/thumb.webp?v=1612be24fa44"
+      "preview": "themes/clouds/preview.png?v=228740a334f1",
+      "thumbnail": "themes/clouds/thumb.webp?v=228740a334f1"
     },
     {
       "id": "clouds-midnight",
@@ -106,8 +106,8 @@
         "ace"
       ],
       "theme": "themes/clouds-midnight/theme.json",
-      "preview": "themes/clouds-midnight/preview.png?v=de8d6b78a77a",
-      "thumbnail": "themes/clouds-midnight/thumb.webp?v=de8d6b78a77a"
+      "preview": "themes/clouds-midnight/preview.png?v=4ba2960c1392",
+      "thumbnail": "themes/clouds-midnight/thumb.webp?v=4ba2960c1392"
     },
     {
       "id": "cobalt",
@@ -119,8 +119,8 @@
         "ace"
       ],
       "theme": "themes/cobalt/theme.json",
-      "preview": "themes/cobalt/preview.png?v=2ba4cca000d5",
-      "thumbnail": "themes/cobalt/thumb.webp?v=2ba4cca000d5"
+      "preview": "themes/cobalt/preview.png?v=cc40a4bb0451",
+      "thumbnail": "themes/cobalt/thumb.webp?v=cc40a4bb0451"
     },
     {
       "id": "crimson-editor",
@@ -132,8 +132,8 @@
         "ace"
       ],
       "theme": "themes/crimson-editor/theme.json",
-      "preview": "themes/crimson-editor/preview.png?v=c6e5b4c3512d",
-      "thumbnail": "themes/crimson-editor/thumb.webp?v=c6e5b4c3512d"
+      "preview": "themes/crimson-editor/preview.png?v=5c424d666a05",
+      "thumbnail": "themes/crimson-editor/thumb.webp?v=5c424d666a05"
     },
     {
       "id": "dark-color-blind-safe",
@@ -146,8 +146,8 @@
         "color-blind"
       ],
       "theme": "themes/dark-color-blind-safe/theme.json",
-      "preview": "themes/dark-color-blind-safe/preview.png?v=b9d572a7542c",
-      "thumbnail": "themes/dark-color-blind-safe/thumb.webp?v=b9d572a7542c"
+      "preview": "themes/dark-color-blind-safe/preview.png?v=ca3eb72250b8",
+      "thumbnail": "themes/dark-color-blind-safe/thumb.webp?v=ca3eb72250b8"
     },
     {
       "id": "dawn",
@@ -159,8 +159,8 @@
         "ace"
       ],
       "theme": "themes/dawn/theme.json",
-      "preview": "themes/dawn/preview.png?v=b4ae93e60319",
-      "thumbnail": "themes/dawn/thumb.webp?v=b4ae93e60319"
+      "preview": "themes/dawn/preview.png?v=393be5dd3048",
+      "thumbnail": "themes/dawn/thumb.webp?v=393be5dd3048"
     },
     {
       "id": "dracula",
@@ -172,8 +172,8 @@
         "ace"
       ],
       "theme": "themes/dracula/theme.json",
-      "preview": "themes/dracula/preview.png?v=feae090b86a5",
-      "thumbnail": "themes/dracula/thumb.webp?v=feae090b86a5"
+      "preview": "themes/dracula/preview.png?v=df6be0e2a04b",
+      "thumbnail": "themes/dracula/thumb.webp?v=df6be0e2a04b"
     },
     {
       "id": "dreamweaver",
@@ -185,8 +185,8 @@
         "ace"
       ],
       "theme": "themes/dreamweaver/theme.json",
-      "preview": "themes/dreamweaver/preview.png?v=9d30e1234e83",
-      "thumbnail": "themes/dreamweaver/thumb.webp?v=9d30e1234e83"
+      "preview": "themes/dreamweaver/preview.png?v=f48835ca4823",
+      "thumbnail": "themes/dreamweaver/thumb.webp?v=f48835ca4823"
     },
     {
       "id": "eclipse",
@@ -198,8 +198,8 @@
         "ace"
       ],
       "theme": "themes/eclipse/theme.json",
-      "preview": "themes/eclipse/preview.png?v=995d5da596f3",
-      "thumbnail": "themes/eclipse/thumb.webp?v=995d5da596f3"
+      "preview": "themes/eclipse/preview.png?v=377c32692261",
+      "thumbnail": "themes/eclipse/thumb.webp?v=377c32692261"
     },
     {
       "id": "github",
@@ -211,8 +211,8 @@
         "ace"
       ],
       "theme": "themes/github/theme.json",
-      "preview": "themes/github/preview.png?v=8e794bc95962",
-      "thumbnail": "themes/github/thumb.webp?v=8e794bc95962"
+      "preview": "themes/github/preview.png?v=531e24ac0939",
+      "thumbnail": "themes/github/thumb.webp?v=531e24ac0939"
     },
     {
       "id": "github-dark",
@@ -226,8 +226,8 @@
         "primer"
       ],
       "theme": "themes/github-dark/theme.json",
-      "preview": "themes/github-dark/preview.png?v=851f21d11460",
-      "thumbnail": "themes/github-dark/thumb.webp?v=851f21d11460"
+      "preview": "themes/github-dark/preview.png?v=e975643010b2",
+      "thumbnail": "themes/github-dark/thumb.webp?v=e975643010b2"
     },
     {
       "id": "github-light",
@@ -241,8 +241,8 @@
         "primer"
       ],
       "theme": "themes/github-light/theme.json",
-      "preview": "themes/github-light/preview.png?v=63005cebdf7a",
-      "thumbnail": "themes/github-light/thumb.webp?v=63005cebdf7a"
+      "preview": "themes/github-light/preview.png?v=0bdf3c5a8ef2",
+      "thumbnail": "themes/github-light/thumb.webp?v=0bdf3c5a8ef2"
     },
     {
       "id": "gob",
@@ -254,8 +254,8 @@
         "ace"
       ],
       "theme": "themes/gob/theme.json",
-      "preview": "themes/gob/preview.png?v=9ad725b87e8f",
-      "thumbnail": "themes/gob/thumb.webp?v=9ad725b87e8f"
+      "preview": "themes/gob/preview.png?v=62c0a589b602",
+      "thumbnail": "themes/gob/thumb.webp?v=62c0a589b602"
     },
     {
       "id": "gruvbox",
@@ -267,8 +267,8 @@
         "ace"
       ],
       "theme": "themes/gruvbox/theme.json",
-      "preview": "themes/gruvbox/preview.png?v=76981f2cdf5f",
-      "thumbnail": "themes/gruvbox/thumb.webp?v=76981f2cdf5f"
+      "preview": "themes/gruvbox/preview.png?v=761306522e26",
+      "thumbnail": "themes/gruvbox/thumb.webp?v=761306522e26"
     },
     {
       "id": "high-contrast-dark",
@@ -281,8 +281,8 @@
         "high-contrast"
       ],
       "theme": "themes/high-contrast-dark/theme.json",
-      "preview": "themes/high-contrast-dark/preview.png?v=b8952bd864e4",
-      "thumbnail": "themes/high-contrast-dark/thumb.webp?v=b8952bd864e4"
+      "preview": "themes/high-contrast-dark/preview.png?v=4d64fa1a63a5",
+      "thumbnail": "themes/high-contrast-dark/thumb.webp?v=4d64fa1a63a5"
     },
     {
       "id": "high-contrast-light",
@@ -295,8 +295,8 @@
         "high-contrast"
       ],
       "theme": "themes/high-contrast-light/theme.json",
-      "preview": "themes/high-contrast-light/preview.png?v=a4d96e842593",
-      "thumbnail": "themes/high-contrast-light/thumb.webp?v=a4d96e842593"
+      "preview": "themes/high-contrast-light/preview.png?v=b2c2d4983027",
+      "thumbnail": "themes/high-contrast-light/thumb.webp?v=b2c2d4983027"
     },
     {
       "id": "idle-fingers",
@@ -308,8 +308,8 @@
         "ace"
       ],
       "theme": "themes/idle-fingers/theme.json",
-      "preview": "themes/idle-fingers/preview.png?v=619aef808463",
-      "thumbnail": "themes/idle-fingers/thumb.webp?v=619aef808463"
+      "preview": "themes/idle-fingers/preview.png?v=0a0c97420755",
+      "thumbnail": "themes/idle-fingers/thumb.webp?v=0a0c97420755"
     },
     {
       "id": "iplastic",
@@ -321,8 +321,8 @@
         "ace"
       ],
       "theme": "themes/iplastic/theme.json",
-      "preview": "themes/iplastic/preview.png?v=fed2b14d278f",
-      "thumbnail": "themes/iplastic/thumb.webp?v=fed2b14d278f"
+      "preview": "themes/iplastic/preview.png?v=eace749fb03c",
+      "thumbnail": "themes/iplastic/thumb.webp?v=eace749fb03c"
     },
     {
       "id": "katzenmilch",
@@ -334,8 +334,8 @@
         "ace"
       ],
       "theme": "themes/katzenmilch/theme.json",
-      "preview": "themes/katzenmilch/preview.png?v=153dd3df8884",
-      "thumbnail": "themes/katzenmilch/thumb.webp?v=153dd3df8884"
+      "preview": "themes/katzenmilch/preview.png?v=81056b2fccfd",
+      "thumbnail": "themes/katzenmilch/thumb.webp?v=81056b2fccfd"
     },
     {
       "id": "kr-theme",
@@ -347,8 +347,8 @@
         "ace"
       ],
       "theme": "themes/kr-theme/theme.json",
-      "preview": "themes/kr-theme/preview.png?v=f6fc85ebfc9d",
-      "thumbnail": "themes/kr-theme/thumb.webp?v=f6fc85ebfc9d"
+      "preview": "themes/kr-theme/preview.png?v=5daae586886a",
+      "thumbnail": "themes/kr-theme/thumb.webp?v=5daae586886a"
     },
     {
       "id": "kuroir",
@@ -360,8 +360,8 @@
         "ace"
       ],
       "theme": "themes/kuroir/theme.json",
-      "preview": "themes/kuroir/preview.png?v=5f5142805c38",
-      "thumbnail": "themes/kuroir/thumb.webp?v=5f5142805c38"
+      "preview": "themes/kuroir/preview.png?v=70577300052e",
+      "thumbnail": "themes/kuroir/thumb.webp?v=70577300052e"
     },
     {
       "id": "light-color-blind-safe",
@@ -374,8 +374,8 @@
         "color-blind"
       ],
       "theme": "themes/light-color-blind-safe/theme.json",
-      "preview": "themes/light-color-blind-safe/preview.png?v=9d7df3b75f99",
-      "thumbnail": "themes/light-color-blind-safe/thumb.webp?v=9d7df3b75f99"
+      "preview": "themes/light-color-blind-safe/preview.png?v=fb75a876587b",
+      "thumbnail": "themes/light-color-blind-safe/thumb.webp?v=fb75a876587b"
     },
     {
       "id": "merbivore",
@@ -387,8 +387,8 @@
         "ace"
       ],
       "theme": "themes/merbivore/theme.json",
-      "preview": "themes/merbivore/preview.png?v=8ba20b72e56f",
-      "thumbnail": "themes/merbivore/thumb.webp?v=8ba20b72e56f"
+      "preview": "themes/merbivore/preview.png?v=25d56adffda7",
+      "thumbnail": "themes/merbivore/thumb.webp?v=25d56adffda7"
     },
     {
       "id": "mono-industrial",
@@ -400,8 +400,8 @@
         "ace"
       ],
       "theme": "themes/mono-industrial/theme.json",
-      "preview": "themes/mono-industrial/preview.png?v=2c4a80130617",
-      "thumbnail": "themes/mono-industrial/thumb.webp?v=2c4a80130617"
+      "preview": "themes/mono-industrial/preview.png?v=4133b0432ad9",
+      "thumbnail": "themes/mono-industrial/thumb.webp?v=4133b0432ad9"
     },
     {
       "id": "monokai",
@@ -413,8 +413,8 @@
         "ace"
       ],
       "theme": "themes/monokai/theme.json",
-      "preview": "themes/monokai/preview.png?v=ad25522fe8ab",
-      "thumbnail": "themes/monokai/thumb.webp?v=ad25522fe8ab"
+      "preview": "themes/monokai/preview.png?v=de051eb0464e",
+      "thumbnail": "themes/monokai/thumb.webp?v=de051eb0464e"
     },
     {
       "id": "nord-dark",
@@ -426,8 +426,8 @@
         "ace"
       ],
       "theme": "themes/nord-dark/theme.json",
-      "preview": "themes/nord-dark/preview.png?v=28a1ef10192b",
-      "thumbnail": "themes/nord-dark/thumb.webp?v=28a1ef10192b"
+      "preview": "themes/nord-dark/preview.png?v=a4f53f0f00ea",
+      "thumbnail": "themes/nord-dark/thumb.webp?v=a4f53f0f00ea"
     },
     {
       "id": "pastel-on-dark",
@@ -439,8 +439,8 @@
         "ace"
       ],
       "theme": "themes/pastel-on-dark/theme.json",
-      "preview": "themes/pastel-on-dark/preview.png?v=8bee265f470f",
-      "thumbnail": "themes/pastel-on-dark/thumb.webp?v=8bee265f470f"
+      "preview": "themes/pastel-on-dark/preview.png?v=9156932a7235",
+      "thumbnail": "themes/pastel-on-dark/thumb.webp?v=9156932a7235"
     },
     {
       "id": "solarized-dark",
@@ -452,8 +452,8 @@
         "ace"
       ],
       "theme": "themes/solarized-dark/theme.json",
-      "preview": "themes/solarized-dark/preview.png?v=b2313418c873",
-      "thumbnail": "themes/solarized-dark/thumb.webp?v=b2313418c873"
+      "preview": "themes/solarized-dark/preview.png?v=1d81446ea2b9",
+      "thumbnail": "themes/solarized-dark/thumb.webp?v=1d81446ea2b9"
     },
     {
       "id": "solarized-light",
@@ -465,8 +465,8 @@
         "ace"
       ],
       "theme": "themes/solarized-light/theme.json",
-      "preview": "themes/solarized-light/preview.png?v=602d9c64eccb",
-      "thumbnail": "themes/solarized-light/thumb.webp?v=602d9c64eccb"
+      "preview": "themes/solarized-light/preview.png?v=c8ded63e2d60",
+      "thumbnail": "themes/solarized-light/thumb.webp?v=c8ded63e2d60"
     },
     {
       "id": "sqlserver",
@@ -478,8 +478,8 @@
         "ace"
       ],
       "theme": "themes/sqlserver/theme.json",
-      "preview": "themes/sqlserver/preview.png?v=528a41c70ad4",
-      "thumbnail": "themes/sqlserver/thumb.webp?v=528a41c70ad4"
+      "preview": "themes/sqlserver/preview.png?v=8cb2d6c68dea",
+      "thumbnail": "themes/sqlserver/thumb.webp?v=8cb2d6c68dea"
     },
     {
       "id": "terminal",
@@ -491,8 +491,8 @@
         "ace"
       ],
       "theme": "themes/terminal/theme.json",
-      "preview": "themes/terminal/preview.png?v=12bf1225613b",
-      "thumbnail": "themes/terminal/thumb.webp?v=12bf1225613b"
+      "preview": "themes/terminal/preview.png?v=9c1ab3b9bf0e",
+      "thumbnail": "themes/terminal/thumb.webp?v=9c1ab3b9bf0e"
     },
     {
       "id": "textmate",
@@ -504,8 +504,8 @@
         "ace"
       ],
       "theme": "themes/textmate/theme.json",
-      "preview": "themes/textmate/preview.png?v=1fdeaaeff898",
-      "thumbnail": "themes/textmate/thumb.webp?v=1fdeaaeff898"
+      "preview": "themes/textmate/preview.png?v=e0145f5725dd",
+      "thumbnail": "themes/textmate/thumb.webp?v=e0145f5725dd"
     },
     {
       "id": "tomorrow",
@@ -517,8 +517,8 @@
         "ace"
       ],
       "theme": "themes/tomorrow/theme.json",
-      "preview": "themes/tomorrow/preview.png?v=71060d2f1964",
-      "thumbnail": "themes/tomorrow/thumb.webp?v=71060d2f1964"
+      "preview": "themes/tomorrow/preview.png?v=8aeb0d29bcf0",
+      "thumbnail": "themes/tomorrow/thumb.webp?v=8aeb0d29bcf0"
     },
     {
       "id": "tomorrow-night",
@@ -530,8 +530,8 @@
         "ace"
       ],
       "theme": "themes/tomorrow-night/theme.json",
-      "preview": "themes/tomorrow-night/preview.png?v=12805846272f",
-      "thumbnail": "themes/tomorrow-night/thumb.webp?v=12805846272f"
+      "preview": "themes/tomorrow-night/preview.png?v=8c6cf730b578",
+      "thumbnail": "themes/tomorrow-night/thumb.webp?v=8c6cf730b578"
     },
     {
       "id": "tomorrow-night-blue",
@@ -543,8 +543,8 @@
         "ace"
       ],
       "theme": "themes/tomorrow-night-blue/theme.json",
-      "preview": "themes/tomorrow-night-blue/preview.png?v=b80a5b17f470",
-      "thumbnail": "themes/tomorrow-night-blue/thumb.webp?v=b80a5b17f470"
+      "preview": "themes/tomorrow-night-blue/preview.png?v=c4752ec683f5",
+      "thumbnail": "themes/tomorrow-night-blue/thumb.webp?v=c4752ec683f5"
     },
     {
       "id": "tomorrow-night-bright",
@@ -556,8 +556,8 @@
         "ace"
       ],
       "theme": "themes/tomorrow-night-bright/theme.json",
-      "preview": "themes/tomorrow-night-bright/preview.png?v=61bce265c2eb",
-      "thumbnail": "themes/tomorrow-night-bright/thumb.webp?v=61bce265c2eb"
+      "preview": "themes/tomorrow-night-bright/preview.png?v=98745aaba926",
+      "thumbnail": "themes/tomorrow-night-bright/thumb.webp?v=98745aaba926"
     },
     {
       "id": "tomorrow-night-eighties",
@@ -569,8 +569,8 @@
         "ace"
       ],
       "theme": "themes/tomorrow-night-eighties/theme.json",
-      "preview": "themes/tomorrow-night-eighties/preview.png?v=1ad53ee63ab5",
-      "thumbnail": "themes/tomorrow-night-eighties/thumb.webp?v=1ad53ee63ab5"
+      "preview": "themes/tomorrow-night-eighties/preview.png?v=af3e9c6809f2",
+      "thumbnail": "themes/tomorrow-night-eighties/thumb.webp?v=af3e9c6809f2"
     },
     {
       "id": "twilight",
@@ -582,8 +582,8 @@
         "ace"
       ],
       "theme": "themes/twilight/theme.json",
-      "preview": "themes/twilight/preview.png?v=00c2ae3bfda0",
-      "thumbnail": "themes/twilight/thumb.webp?v=00c2ae3bfda0"
+      "preview": "themes/twilight/preview.png?v=c0a51bf6d89e",
+      "thumbnail": "themes/twilight/thumb.webp?v=c0a51bf6d89e"
     },
     {
       "id": "undergrowth",
@@ -597,8 +597,8 @@
         "green"
       ],
       "theme": "themes/undergrowth/theme.json",
-      "preview": "themes/undergrowth/preview.png?v=e2a5c482a12c",
-      "thumbnail": "themes/undergrowth/thumb.webp?v=e2a5c482a12c"
+      "preview": "themes/undergrowth/preview.png?v=6a39085915ed",
+      "thumbnail": "themes/undergrowth/thumb.webp?v=6a39085915ed"
     },
     {
       "id": "vibrant-ink",
@@ -610,8 +610,8 @@
         "ace"
       ],
       "theme": "themes/vibrant-ink/theme.json",
-      "preview": "themes/vibrant-ink/preview.png?v=0a847b6e8cad",
-      "thumbnail": "themes/vibrant-ink/thumb.webp?v=0a847b6e8cad"
+      "preview": "themes/vibrant-ink/preview.png?v=dc69a817a3b9",
+      "thumbnail": "themes/vibrant-ink/thumb.webp?v=dc69a817a3b9"
     },
     {
       "id": "xcode",
@@ -623,8 +623,8 @@
         "ace"
       ],
       "theme": "themes/xcode/theme.json",
-      "preview": "themes/xcode/preview.png?v=e05459f6dae3",
-      "thumbnail": "themes/xcode/thumb.webp?v=e05459f6dae3"
+      "preview": "themes/xcode/preview.png?v=618fc171d9ff",
+      "thumbnail": "themes/xcode/thumb.webp?v=618fc171d9ff"
     }
   ]
 }
