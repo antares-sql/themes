@@ -51,6 +51,7 @@ The themes tagged `ace` are the code editor themes Antares inherited from the Ac
 | Theme | Appearance | Preview |
 |---|---|---|
 | [Ambiance](themes/ambiance) | 🌙 Dark | <img src="themes/ambiance/thumb.webp" width="240"> |
+| [Aquascape](themes/aquascape) | 🌙 Dark | <img src="themes/aquascape/thumb.webp" width="240"> |
 | [Chaos](themes/chaos) | 🌙 Dark | <img src="themes/chaos/thumb.webp" width="240"> |
 | [Chrome](themes/chrome) | ☀️ Light | <img src="themes/chrome/thumb.webp" width="240"> |
 | [Clouds](themes/clouds) | ☀️ Light | <img src="themes/clouds/thumb.webp" width="240"> |

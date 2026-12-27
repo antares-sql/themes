@@ -15,6 +15,21 @@
       "thumbnail": "themes/ambiance/thumb.webp?v=ced28da54aa0"
     },
     {
+      "id": "aquascape",
+      "name": "Aquascape",
+      "appearance": "dark",
+      "author": "Fabio Di Stasio",
+      "description": "A planted aquarium at night: deep teal water and lush green stems, with Rotala red, neon tetra blue, ember orange and pale sand.",
+      "tags": [
+        "nature",
+        "aquarium",
+        "teal"
+      ],
+      "theme": "themes/aquascape/theme.json",
+      "preview": "themes/aquascape/preview.png?v=090c26c784e6",
+      "thumbnail": "themes/aquascape/thumb.webp?v=090c26c784e6"
+    },
+    {
       "id": "chaos",
       "name": "Chaos",
       "appearance": "dark",
