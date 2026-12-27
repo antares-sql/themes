@@ -88,6 +88,9 @@
     "size-chart-fill": "#58c554",
     "size-chart-track": "#4a4948"
   },
+  "accent": {
+    "default": "#00aeef"
+  },
   "editor": {
     "colors": {
       "background": "#161616",
