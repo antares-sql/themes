@@ -293,6 +293,30 @@
         },
         "size-chart-track": {
           "$ref": "#/definitions/color"
+        },
+        "chart-series-1": {
+          "$ref": "#/definitions/color"
+        },
+        "chart-series-2": {
+          "$ref": "#/definitions/color"
+        },
+        "chart-series-3": {
+          "$ref": "#/definitions/color"
+        },
+        "chart-series-4": {
+          "$ref": "#/definitions/color"
+        },
+        "chart-series-5": {
+          "$ref": "#/definitions/color"
+        },
+        "chart-series-6": {
+          "$ref": "#/definitions/color"
+        },
+        "chart-series-7": {
+          "$ref": "#/definitions/color"
+        },
+        "chart-series-8": {
+          "$ref": "#/definitions/color"
         }
       }
     },
@@ -363,6 +387,11 @@
           "pattern": "^#[0-9a-fA-F]{6}$",
           "description": "Default #FFCE54"
         },
+        "chestnut": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$",
+          "description": "Default #96592A"
+        },
         "moss": {
           "type": "string",
           "pattern": "^#[0-9a-fA-F]{6}$",
@@ -408,10 +437,20 @@
           "pattern": "^#[0-9a-fA-F]{6}$",
           "description": "Default #AC92EC"
         },
+        "amethyst": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$",
+          "description": "Default #8E2BC4"
+        },
         "pink-rose": {
           "type": "string",
           "pattern": "^#[0-9a-fA-F]{6}$",
           "description": "Default #EC87C0"
+        },
+        "fuchsia": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$",
+          "description": "Default #E522C2"
         },
         "smoke": {
           "type": "string",

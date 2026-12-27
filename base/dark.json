@@ -83,7 +83,15 @@
     "type-enum": "goldenrod",
     "type-unknown": "gray",
     "size-chart-fill": "lime",
-    "size-chart-track": "white"
+    "size-chart-track": "white",
+    "chart-series-1": "#338ced",
+    "chart-series-2": "#e76624",
+    "chart-series-3": "#00a888",
+    "chart-series-4": "#d28e05",
+    "chart-series-5": "#e24d8b",
+    "chart-series-6": "#0aac23",
+    "chart-series-7": "#9887ef",
+    "chart-series-8": "#eb6263"
   },
   "shape": {
     "radius": "0.3rem",

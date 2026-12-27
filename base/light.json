@@ -83,7 +83,15 @@
     "type-enum": "#966800",
     "type-unknown": "#6b6b6b",
     "size-chart-fill": "teal",
-    "size-chart-track": "silver"
+    "size-chart-track": "silver",
+    "chart-series-1": "#257de0",
+    "chart-series-2": "#f47230",
+    "chart-series-3": "#00b894",
+    "chart-series-4": "#f2a600",
+    "chart-series-5": "#ee7fac",
+    "chart-series-6": "#008a17",
+    "chart-series-7": "#6a4ce2",
+    "chart-series-8": "#ec4647"
   },
   "shape": {
     "radius": "0.3rem",

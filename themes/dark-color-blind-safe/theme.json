@@ -32,6 +32,7 @@
     "rose": "#D55E00",
     "fire": "#DDCC77",
     "sunflower": "#F0E442",
+    "chestnut": "#AAEEDD",
     "moss": "#999933",
     "grass": "#117733",
     "emerald": "#009E73",
@@ -41,7 +42,9 @@
     "blue-jeans": "#0072B2",
     "stone": "#56B4E9",
     "lavander": "#AA4499",
+    "amethyst": "#7700DD",
     "pink-rose": "#CC79A7",
+    "fuchsia": "#AA44FF",
     "smoke": "#BBBBBB",
     "slate": "#882255"
   }
