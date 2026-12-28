@@ -52,6 +52,7 @@ The themes tagged `ace` are the code editor themes Antares inherited from the Ac
 |---|---|---|
 | [Ambiance](themes/ambiance) | 🌙 Dark | <img src="themes/ambiance/thumb.webp" width="240"> |
 | [Aquascape](themes/aquascape) | 🌙 Dark | <img src="themes/aquascape/thumb.webp" width="240"> |
+| [Black Waters](themes/black-waters) | 🌙 Dark | <img src="themes/black-waters/thumb.webp" width="240"> |
 | [Catppuccin Latte](themes/catppuccin-latte) | ☀️ Light | <img src="themes/catppuccin-latte/thumb.webp" width="240"> |
 | [Catppuccin Mocha](themes/catppuccin-mocha) | 🌙 Dark | <img src="themes/catppuccin-mocha/thumb.webp" width="240"> |
 | [Chaos](themes/chaos) | 🌙 Dark | <img src="themes/chaos/thumb.webp" width="240"> |
@@ -74,6 +75,7 @@ The themes tagged `ace` are the code editor themes Antares inherited from the Ac
 | [High Contrast Light](themes/high-contrast-light) | ☀️ Light | <img src="themes/high-contrast-light/thumb.webp" width="240"> |
 | [Idle Fingers](themes/idle-fingers) | 🌙 Dark | <img src="themes/idle-fingers/thumb.webp" width="240"> |
 | [IPlastic](themes/iplastic) | ☀️ Light | <img src="themes/iplastic/thumb.webp" width="240"> |
+| [Iwagumi](themes/iwagumi) | ☀️ Light | <img src="themes/iwagumi/thumb.webp" width="240"> |
 | [KatzenMilch](themes/katzenmilch) | ☀️ Light | <img src="themes/katzenmilch/thumb.webp" width="240"> |
 | [krTheme](themes/kr-theme) | 🌙 Dark | <img src="themes/kr-theme/thumb.webp" width="240"> |
 | [Kuroir](themes/kuroir) | ☀️ Light | <img src="themes/kuroir/thumb.webp" width="240"> |
@@ -83,6 +85,7 @@ The themes tagged `ace` are the code editor themes Antares inherited from the Ac
 | [Monokai](themes/monokai) | 🌙 Dark | <img src="themes/monokai/thumb.webp" width="240"> |
 | [Nord Dark](themes/nord-dark) | 🌙 Dark | <img src="themes/nord-dark/thumb.webp" width="240"> |
 | [Pastel on Dark](themes/pastel-on-dark) | 🌙 Dark | <img src="themes/pastel-on-dark/thumb.webp" width="240"> |
+| [Ryoboku](themes/ryoboku) | 🌙 Dark | <img src="themes/ryoboku/thumb.webp" width="240"> |
 | [Solarized Dark](themes/solarized-dark) | 🌙 Dark | <img src="themes/solarized-dark/thumb.webp" width="240"> |
 | [Solarized Light](themes/solarized-light) | ☀️ Light | <img src="themes/solarized-light/thumb.webp" width="240"> |
 | [SQL Server](themes/sqlserver) | ☀️ Light | <img src="themes/sqlserver/thumb.webp" width="240"> |

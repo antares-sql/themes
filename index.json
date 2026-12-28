@@ -30,6 +30,21 @@
       "thumbnail": "themes/aquascape/thumb.webp?v=985079b4a42c"
     },
     {
+      "id": "black-waters",
+      "name": "Black Waters",
+      "appearance": "dark",
+      "author": "Fabio Di Stasio",
+      "description": "A blackwater biotope: tannin-stained water, almost black, lit by amber reflections over leaf litter, with the neon blue and red of cardinal tetras.",
+      "tags": [
+        "nature",
+        "aquarium",
+        "amber"
+      ],
+      "theme": "themes/black-waters/theme.json",
+      "preview": "themes/black-waters/preview.png?v=75d58c604439",
+      "thumbnail": "themes/black-waters/thumb.webp?v=75d58c604439"
+    },
+    {
       "id": "catppuccin-latte",
       "name": "Catppuccin Latte",
       "appearance": "light",
@@ -325,6 +340,21 @@
       "thumbnail": "themes/iplastic/thumb.webp?v=eace749fb03c"
     },
     {
+      "id": "iwagumi",
+      "name": "Iwagumi",
+      "appearance": "light",
+      "author": "Fabio Di Stasio",
+      "description": "An Iwagumi layout, the Japanese art of stones: pale misty water, grey-blue Seiryu rocks and a low green carpet, with touches of sand and tetra red.",
+      "tags": [
+        "nature",
+        "aquarium",
+        "minimal"
+      ],
+      "theme": "themes/iwagumi/theme.json",
+      "preview": "themes/iwagumi/preview.png?v=a7623acc60ce",
+      "thumbnail": "themes/iwagumi/thumb.webp?v=a7623acc60ce"
+    },
+    {
       "id": "katzenmilch",
       "name": "KatzenMilch",
       "appearance": "light",
@@ -441,6 +471,21 @@
       "theme": "themes/pastel-on-dark/theme.json",
       "preview": "themes/pastel-on-dark/preview.png?v=9156932a7235",
       "thumbnail": "themes/pastel-on-dark/thumb.webp?v=9156932a7235"
+    },
+    {
+      "id": "ryoboku",
+      "name": "Ryoboku",
+      "appearance": "dark",
+      "author": "Fabio Di Stasio",
+      "description": "A Ryoboku layout, built around driftwood: dark bark and twisted branches covered in moss and ferns, with Bucephalandra teal, amber wood and cherry shrimp red.",
+      "tags": [
+        "nature",
+        "aquarium",
+        "brown"
+      ],
+      "theme": "themes/ryoboku/theme.json",
+      "preview": "themes/ryoboku/preview.png?v=c956dfb65f1a",
+      "thumbnail": "themes/ryoboku/thumb.webp?v=c956dfb65f1a"
     },
     {
       "id": "solarized-dark",

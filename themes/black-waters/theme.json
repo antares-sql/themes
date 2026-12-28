@@ -1,0 +1,196 @@
+{
+  "$schema": "https://raw.githubusercontent.com/antares-sql/themes/main/schema/theme.schema.json",
+  "schemaVersion": 1,
+  "id": "black-waters",
+  "name": "Black Waters",
+  "appearance": "dark",
+  "author": "Fabio Di Stasio",
+  "description": "A blackwater biotope: tannin-stained water, almost black, lit by amber reflections over leaf litter, with the neon blue and red of cardinal tetras.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "tags": [
+    "nature",
+    "aquarium",
+    "amber"
+  ],
+  "colors": {
+    "bg-app": "#0e0806",
+    "bg-panel": "#1a0f0a",
+    "bg-panel-hover": "#371f13",
+    "bg-surface": "#0e0806",
+    "bg-raised": "#311b10",
+    "bg-titlebar": "#25140c",
+    "bg-settingbar": "#25140c",
+    "settingbar-text": "#f3e2ca",
+    "bg-tabbar": "#25140c",
+    "bg-card": "rgb(49 27 16 / 55%)",
+    "bg-hover": "rgb(255 212 163 / 6%)",
+    "bg-hover-strong": "rgb(255 212 163 / 11%)",
+    "bg-overlay": "rgb(255 212 163 / 16%)",
+    "text": "#f3e2ca",
+    "text-muted": "#c4a68a",
+    "text-placeholder": "#ad8f75",
+    "success": "#8fb356",
+    "warning": "#ecb23f",
+    "error": "#f26d5e",
+    "border": "#46281a",
+    "border-subtle": "#28160e",
+    "separator": "#4d2d1d",
+    "divider": "rgb(255 212 163 / 11%)",
+    "shadow-color": "#040201",
+    "input-bg": "#1a0f0a",
+    "input-bg-readonly": "#0e0806",
+    "input-bg-disabled": "#0e0806",
+    "menu-hover-bg": "#311b10",
+    "menu-hover-text": "accent",
+    "modal-header-bg": "#25140c",
+    "modal-header-text": "#f3e2ca",
+    "context-bg": "#160c08",
+    "context-text": "#f3e2ca",
+    "context-hover": "rgb(255 212 163 / 13%)",
+    "context-border": "#46281a",
+    "tooltip-bg": "rgb(90 48 21 / 97%)",
+    "tooltip-text": "#fcedd6",
+    "btn-dark-bg": "#422516",
+    "btn-dark-bg-hover": "#56311e",
+    "btn-gray-bg": "#2c190f",
+    "btn-gray-bg-hover": "#422516",
+    "btn-text": "#fbeedb",
+    "code-bg": "#090504",
+    "code-border": "#46281a",
+    "code-text": "#dcc3a5",
+    "scrollbar-track": "#1a0f0a",
+    "scrollbar-thumb": "rgb(196 166 138 / 45%)",
+    "scrollbar-thumb-hover": "#c4a68a",
+    "grid-header-bg": "#0e0806",
+    "grid-header-border": "#28160e",
+    "grid-row-bg": "#1a0f0a",
+    "grid-border": "#0e0806",
+    "grid-cell-focus": "#cf7a2c",
+    "grid-cell-focus-bg": "rgb(207 122 44 / 15%)",
+    "table-border": "#46281a",
+    "table-row-alt": "#140b08",
+    "table-row-hover": "#2a170e",
+    "table-row-active": "#311b10",
+    "table-row-selected": "#48270f",
+    "diagram-dot": "rgb(255 212 163 / 8%)",
+    "diagram-table-bg": "#1a0f0a",
+    "diagram-table-border": "#704430",
+    "diagram-header-bg": "#311b10",
+    "diagram-row-linked": "rgb(207 122 44 / 8%)",
+    "diagram-row-hover": "rgb(255 212 163 / 8%)",
+    "diagram-relation": "#a87f64",
+    "type-string": "#dcb36c",
+    "type-number": "#58b9e0",
+    "type-date": "#f3806f",
+    "type-bit": "#67cbbb",
+    "type-blob": "#c59ae0",
+    "type-array": "#b9bd62",
+    "type-enum": "#f09a4c",
+    "type-unknown": "#ad8f75",
+    "size-chart-fill": "#cf7a2c",
+    "size-chart-track": "#46281a"
+  },
+  "accent": {
+    "default": "#cf7a2c"
+  },
+  "editor": {
+    "colors": {
+      "background": "#0b0604",
+      "foreground": "#f3e2ca",
+      "cursor": "#58b9e0",
+      "selection": "rgb(207 122 44 / 32%)",
+      "gutterBackground": "#150c08",
+      "gutterForeground": "#a3866d",
+      "gutterActiveLine": "rgb(255 212 163 / 7%)",
+      "activeLine": "rgb(255 212 163 / 4%)",
+      "matchingBracket": "rgb(88 185 224 / 34%)",
+      "selectionMatch": "rgb(207 122 44 / 20%)",
+      "invisible": "#5e3a28"
+    },
+    "syntax": {
+      "keyword": {
+        "color": "#f08d3e"
+      },
+      "operator": {
+        "color": "#c79f7c"
+      },
+      "type": {
+        "color": "#58b9e0"
+      },
+      "builtin": {
+        "color": "#f3806f"
+      },
+      "number": {
+        "color": "#67cbbb"
+      },
+      "atom": {
+        "color": "#67cbbb"
+      },
+      "string": {
+        "color": "#dcb36c"
+      },
+      "regexp": {
+        "color": "#b9bd62"
+      },
+      "comment": {
+        "color": "#a0846c",
+        "fontStyle": "italic"
+      },
+      "variable": {
+        "color": "#ead6bb"
+      },
+      "property": {
+        "color": "#ead6bb"
+      },
+      "punctuation": {
+        "color": "#c0a387"
+      },
+      "tag": {
+        "color": "#f08d3e"
+      },
+      "attribute": {
+        "color": "#f3806f"
+      },
+      "attributeValue": {
+        "color": "#dcb36c"
+      },
+      "tagPunctuation": {
+        "color": "#c0a387"
+      },
+      "heading": {
+        "color": "#f08d3e",
+        "fontWeight": "bold"
+      },
+      "emphasis": {
+        "color": "#f3e2ca",
+        "fontStyle": "italic"
+      },
+      "strong": {
+        "color": "#f3e2ca",
+        "fontWeight": "bold"
+      },
+      "link": {
+        "color": "#58b9e0",
+        "textDecoration": "underline"
+      },
+      "list": {
+        "color": "#f3806f"
+      },
+      "quote": {
+        "color": "#c4a68a",
+        "fontStyle": "italic"
+      },
+      "monospace": {
+        "color": "#f3806f"
+      },
+      "meta": {
+        "color": "#ad8f75"
+      },
+      "invalid": {
+        "color": "#ffd6ce",
+        "backgroundColor": "#6b1d18"
+      }
+    }
+  }
+}

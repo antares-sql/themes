@@ -1,0 +1,196 @@
+{
+  "$schema": "https://raw.githubusercontent.com/antares-sql/themes/main/schema/theme.schema.json",
+  "schemaVersion": 1,
+  "id": "iwagumi",
+  "name": "Iwagumi",
+  "appearance": "light",
+  "author": "Fabio Di Stasio",
+  "description": "An Iwagumi layout, the Japanese art of stones: pale misty water, grey-blue Seiryu rocks and a low green carpet, with touches of sand and tetra red.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "tags": [
+    "nature",
+    "aquarium",
+    "minimal"
+  ],
+  "colors": {
+    "bg-app": "#eaf0ef",
+    "bg-panel": "#f0f4f2",
+    "bg-panel-hover": "#d9e3e0",
+    "bg-surface": "#fafcfb",
+    "bg-raised": "#fafcfb",
+    "bg-titlebar": "#dfe8e6",
+    "bg-settingbar": "#46545c",
+    "settingbar-text": "#f2f6f5",
+    "bg-tabbar": "#dfe8e6",
+    "bg-card": "rgb(208 219 217 / 55%)",
+    "bg-hover": "rgb(41 53 59 / 6%)",
+    "bg-hover-strong": "rgb(41 53 59 / 11%)",
+    "bg-overlay": "rgb(41 53 59 / 45%)",
+    "text": "#29353b",
+    "text-muted": "#4c5b62",
+    "text-placeholder": "#5b6a71",
+    "success": "#37752f",
+    "warning": "#956212",
+    "error": "#b83a3a",
+    "border": "#b3c1c1",
+    "border-subtle": "#d0dbd9",
+    "separator": "#c3d0ce",
+    "divider": "rgb(41 53 59 / 11%)",
+    "shadow-color": "#7c8b90",
+    "input-bg": "#fafcfb",
+    "input-bg-readonly": "#f0f4f2",
+    "input-bg-disabled": "#dfe8e6",
+    "menu-hover-bg": "#d9e3e0",
+    "menu-hover-text": "#29353b",
+    "modal-header-bg": "#46545c",
+    "modal-header-text": "#f2f6f5",
+    "context-bg": "#fafcfb",
+    "context-text": "#29353b",
+    "context-hover": "rgb(41 53 59 / 9%)",
+    "context-border": "#b3c1c1",
+    "tooltip-bg": "rgb(56 69 76 / 97%)",
+    "tooltip-text": "#f2f6f5",
+    "btn-dark-bg": "#56666e",
+    "btn-dark-bg-hover": "#46545c",
+    "btn-gray-bg": "#46545c",
+    "btn-gray-bg-hover": "#38454c",
+    "btn-text": "#f7faf9",
+    "code-bg": "#e3ebe9",
+    "code-border": "#b3c1c1",
+    "code-text": "#3e5661",
+    "scrollbar-track": "#f0f4f2",
+    "scrollbar-thumb": "rgb(109 124 130 / 50%)",
+    "scrollbar-thumb-hover": "#6d7c82",
+    "grid-header-bg": "#dfe8e6",
+    "grid-header-border": "#d0dbd9",
+    "grid-row-bg": "#fafcfb",
+    "grid-border": "#dfe8e6",
+    "grid-cell-focus": "#4a7f3a",
+    "grid-cell-focus-bg": "rgb(74 127 58 / 15%)",
+    "table-border": "#c3d0ce",
+    "table-row-alt": "#f1f6f3",
+    "table-row-hover": "#e8f0ec",
+    "table-row-active": "#e4eee8",
+    "table-row-selected": "#d3e4d0",
+    "diagram-dot": "rgb(41 53 59 / 10%)",
+    "diagram-table-bg": "#fafcfb",
+    "diagram-table-border": "#9aabae",
+    "diagram-header-bg": "#dfe8e6",
+    "diagram-row-linked": "rgb(74 127 58 / 8%)",
+    "diagram-row-hover": "rgb(41 53 59 / 8%)",
+    "diagram-relation": "#74858b",
+    "type-string": "#3b7233",
+    "type-number": "#246a99",
+    "type-date": "#b03c3c",
+    "type-bit": "#0f716c",
+    "type-blob": "#74509a",
+    "type-array": "#5f6c17",
+    "type-enum": "#8a5c14",
+    "type-unknown": "#5b6a71",
+    "size-chart-fill": "#4a7f3a",
+    "size-chart-track": "#c3d0ce"
+  },
+  "accent": {
+    "default": "#4a7f3a"
+  },
+  "editor": {
+    "colors": {
+      "background": "#fafcfb",
+      "foreground": "#29353b",
+      "cursor": "#b03c3c",
+      "selection": "rgb(90 151 181 / 30%)",
+      "gutterBackground": "#edf2f0",
+      "gutterForeground": "#53636a",
+      "gutterActiveLine": "rgb(41 53 59 / 9%)",
+      "activeLine": "rgb(41 53 59 / 5%)",
+      "matchingBracket": "rgb(74 127 58 / 32%)",
+      "selectionMatch": "rgb(196 154 74 / 28%)",
+      "invisible": "#b3c1c1"
+    },
+    "syntax": {
+      "keyword": {
+        "color": "#39702c"
+      },
+      "operator": {
+        "color": "#5a6b73"
+      },
+      "type": {
+        "color": "#246a99"
+      },
+      "builtin": {
+        "color": "#0f716c"
+      },
+      "number": {
+        "color": "#b03c3c"
+      },
+      "atom": {
+        "color": "#b03c3c"
+      },
+      "string": {
+        "color": "#86590f"
+      },
+      "regexp": {
+        "color": "#74509a"
+      },
+      "comment": {
+        "color": "#5d6d73",
+        "fontStyle": "italic"
+      },
+      "variable": {
+        "color": "#29353b"
+      },
+      "property": {
+        "color": "#29353b"
+      },
+      "punctuation": {
+        "color": "#5a6b73"
+      },
+      "tag": {
+        "color": "#39702c"
+      },
+      "attribute": {
+        "color": "#0f716c"
+      },
+      "attributeValue": {
+        "color": "#86590f"
+      },
+      "tagPunctuation": {
+        "color": "#5a6b73"
+      },
+      "heading": {
+        "color": "#39702c",
+        "fontWeight": "bold"
+      },
+      "emphasis": {
+        "color": "#29353b",
+        "fontStyle": "italic"
+      },
+      "strong": {
+        "color": "#29353b",
+        "fontWeight": "bold"
+      },
+      "link": {
+        "color": "#246a99",
+        "textDecoration": "underline"
+      },
+      "list": {
+        "color": "#0f716c"
+      },
+      "quote": {
+        "color": "#4c5b62",
+        "fontStyle": "italic"
+      },
+      "monospace": {
+        "color": "#0f716c"
+      },
+      "meta": {
+        "color": "#5b6a71"
+      },
+      "invalid": {
+        "color": "#fafcfb",
+        "backgroundColor": "#b03c3c"
+      }
+    }
+  }
+}

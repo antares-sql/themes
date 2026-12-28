@@ -1,0 +1,196 @@
+{
+  "$schema": "https://raw.githubusercontent.com/antares-sql/themes/main/schema/theme.schema.json",
+  "schemaVersion": 1,
+  "id": "ryoboku",
+  "name": "Ryoboku",
+  "appearance": "dark",
+  "author": "Fabio Di Stasio",
+  "description": "A Ryoboku layout, built around driftwood: dark bark and twisted branches covered in moss and ferns, with Bucephalandra teal, amber wood and cherry shrimp red.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "tags": [
+    "nature",
+    "aquarium",
+    "brown"
+  ],
+  "colors": {
+    "bg-app": "#151712",
+    "bg-panel": "#211c17",
+    "bg-panel-hover": "#3b3128",
+    "bg-surface": "#151712",
+    "bg-raised": "#362d25",
+    "bg-titlebar": "#2b241d",
+    "bg-settingbar": "#2b241d",
+    "settingbar-text": "#ece5d6",
+    "bg-tabbar": "#2b241d",
+    "bg-card": "rgb(54 45 37 / 55%)",
+    "bg-hover": "rgb(230 220 196 / 6%)",
+    "bg-hover-strong": "rgb(230 220 196 / 11%)",
+    "bg-overlay": "rgb(230 220 196 / 16%)",
+    "text": "#ece5d6",
+    "text-muted": "#b9ad99",
+    "text-placeholder": "#a39782",
+    "success": "#7dbb5a",
+    "warning": "#e2b04e",
+    "error": "#ea7a66",
+    "border": "#483c31",
+    "border-subtle": "#2d261f",
+    "separator": "#4d4035",
+    "divider": "rgb(230 220 196 / 11%)",
+    "shadow-color": "#070604",
+    "input-bg": "#211c17",
+    "input-bg-readonly": "#151712",
+    "input-bg-disabled": "#151712",
+    "menu-hover-bg": "#362d25",
+    "menu-hover-text": "accent",
+    "modal-header-bg": "#2b241d",
+    "modal-header-text": "#ece5d6",
+    "context-bg": "#1c1915",
+    "context-text": "#ece5d6",
+    "context-hover": "rgb(230 220 196 / 13%)",
+    "context-border": "#483c31",
+    "tooltip-bg": "rgb(58 69 38 / 97%)",
+    "tooltip-text": "#f0eedb",
+    "btn-dark-bg": "#43382d",
+    "btn-dark-bg-hover": "#54463a",
+    "btn-gray-bg": "#322a22",
+    "btn-gray-bg-hover": "#43382d",
+    "btn-text": "#f5efe2",
+    "code-bg": "#10120e",
+    "code-border": "#483c31",
+    "code-text": "#d0c6b0",
+    "scrollbar-track": "#211c17",
+    "scrollbar-thumb": "rgb(185 173 153 / 45%)",
+    "scrollbar-thumb-hover": "#b9ad99",
+    "grid-header-bg": "#151712",
+    "grid-header-border": "#2d261f",
+    "grid-row-bg": "#211c17",
+    "grid-border": "#151712",
+    "grid-cell-focus": "#859f46",
+    "grid-cell-focus-bg": "rgb(133 159 70 / 15%)",
+    "table-border": "#483c31",
+    "table-row-alt": "#1b1915",
+    "table-row-hover": "#302820",
+    "table-row-active": "#362d25",
+    "table-row-selected": "#38402a",
+    "diagram-dot": "rgb(230 220 196 / 8%)",
+    "diagram-table-bg": "#211c17",
+    "diagram-table-border": "#6b5a49",
+    "diagram-header-bg": "#362d25",
+    "diagram-row-linked": "rgb(133 159 70 / 8%)",
+    "diagram-row-hover": "rgb(230 220 196 / 8%)",
+    "diagram-relation": "#a08d77",
+    "type-string": "#a5c266",
+    "type-number": "#7fbcaa",
+    "type-date": "#e8957c",
+    "type-bit": "#8cc7d6",
+    "type-blob": "#c3a3d0",
+    "type-array": "#d3cf73",
+    "type-enum": "#dfa866",
+    "type-unknown": "#a39782",
+    "size-chart-fill": "#859f46",
+    "size-chart-track": "#483c31"
+  },
+  "accent": {
+    "default": "#859f46"
+  },
+  "editor": {
+    "colors": {
+      "background": "#12140f",
+      "foreground": "#ece5d6",
+      "cursor": "#c3dc7c",
+      "selection": "rgb(127 188 170 / 26%)",
+      "gutterBackground": "#1b1915",
+      "gutterForeground": "#9a8e7b",
+      "gutterActiveLine": "rgb(230 220 196 / 7%)",
+      "activeLine": "rgb(230 220 196 / 4%)",
+      "matchingBracket": "rgb(223 168 102 / 34%)",
+      "selectionMatch": "rgb(133 159 70 / 24%)",
+      "invisible": "#5b4d3f"
+    },
+    "syntax": {
+      "keyword": {
+        "color": "#dfa05e"
+      },
+      "operator": {
+        "color": "#b7a78c"
+      },
+      "type": {
+        "color": "#7fbcaa"
+      },
+      "builtin": {
+        "color": "#dcc67f"
+      },
+      "number": {
+        "color": "#e8957c"
+      },
+      "atom": {
+        "color": "#e8957c"
+      },
+      "string": {
+        "color": "#a5c266"
+      },
+      "regexp": {
+        "color": "#d3cf73"
+      },
+      "comment": {
+        "color": "#968b79",
+        "fontStyle": "italic"
+      },
+      "variable": {
+        "color": "#ded5c2"
+      },
+      "property": {
+        "color": "#ded5c2"
+      },
+      "punctuation": {
+        "color": "#b3a792"
+      },
+      "tag": {
+        "color": "#dfa05e"
+      },
+      "attribute": {
+        "color": "#dcc67f"
+      },
+      "attributeValue": {
+        "color": "#a5c266"
+      },
+      "tagPunctuation": {
+        "color": "#b3a792"
+      },
+      "heading": {
+        "color": "#dfa05e",
+        "fontWeight": "bold"
+      },
+      "emphasis": {
+        "color": "#ece5d6",
+        "fontStyle": "italic"
+      },
+      "strong": {
+        "color": "#ece5d6",
+        "fontWeight": "bold"
+      },
+      "link": {
+        "color": "#7fbcaa",
+        "textDecoration": "underline"
+      },
+      "list": {
+        "color": "#dcc67f"
+      },
+      "quote": {
+        "color": "#b9ad99",
+        "fontStyle": "italic"
+      },
+      "monospace": {
+        "color": "#dcc67f"
+      },
+      "meta": {
+        "color": "#a39782"
+      },
+      "invalid": {
+        "color": "#ffd9cf",
+        "backgroundColor": "#64261c"
+      }
+    }
+  }
+}
