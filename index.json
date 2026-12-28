@@ -15,21 +15,6 @@
       "thumbnail": "themes/ambiance/thumb.webp?v=e9f2c7abf161"
     },
     {
-      "id": "aquascape",
-      "name": "Aquascape",
-      "appearance": "dark",
-      "author": "Fabio Di Stasio",
-      "description": "A planted aquarium at night: deep teal water and lush green stems, with Rotala red, neon tetra blue, ember orange and pale sand.",
-      "tags": [
-        "nature",
-        "aquarium",
-        "teal"
-      ],
-      "theme": "themes/aquascape/theme.json",
-      "preview": "themes/aquascape/preview.png?v=985079b4a42c",
-      "thumbnail": "themes/aquascape/thumb.webp?v=985079b4a42c"
-    },
-    {
       "id": "black-waters",
       "name": "Black Waters",
       "appearance": "dark",

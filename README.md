@@ -51,7 +51,6 @@ The themes tagged `ace` are the code editor themes Antares inherited from the Ac
 | Theme | Appearance | Preview |
 |---|---|---|
 | [Ambiance](themes/ambiance) | 🌙 Dark | <img src="themes/ambiance/thumb.webp" width="240"> |
-| [Aquascape](themes/aquascape) | 🌙 Dark | <img src="themes/aquascape/thumb.webp" width="240"> |
 | [Black Waters](themes/black-waters) | 🌙 Dark | <img src="themes/black-waters/thumb.webp" width="240"> |
 | [Catppuccin Latte](themes/catppuccin-latte) | ☀️ Light | <img src="themes/catppuccin-latte/thumb.webp" width="240"> |
 | [Catppuccin Mocha](themes/catppuccin-mocha) | 🌙 Dark | <img src="themes/catppuccin-mocha/thumb.webp" width="240"> |
